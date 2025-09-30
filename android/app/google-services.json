@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "535841325701",
+    "project_id": "bloc-chat-app-ab704",
+    "storage_bucket": "bloc-chat-app-ab704.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535841325701:android:425ce44fb396cf0ee39fec",
+        "android_client_info": {
+          "package_name": "com.example.bloc_chat_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "535841325701-2h2djaqh2h1inmr6de61nrua5qgjqjsh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bloc_chat_app",
+            "certificate_hash": "26221dec1ebfda112410e961ef8fbdbcdee3eb71"
+          }
+        },
+        {
+          "client_id": "535841325701-6rpuet2gih570sm6pa1enjg0eqgfrc0p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4jIwIZTdk55JaQV583iytxoyQd98Hw2g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "535841325701-6rpuet2gih570sm6pa1enjg0eqgfrc0p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "535841325701-ecato5rgklkff5uhle1m62ahlv88h0pg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.blocChatApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
